@@ -19,7 +19,7 @@
 
 ## News
 
-- 🏆 [2026-04] Our paper ranked **#1 on Hugging Face Daily Papers**!
+- 🏆 [2026-04] Featured on **Hugging Face Daily Papers** (**#2 Paper of the Day**, 140+ upvotes)!
 - 🎉 [2026-04] Our paper has been accepted to **EMNLP 2026 Main Conference**!
 
 
